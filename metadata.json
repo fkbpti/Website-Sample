@@ -1,0 +1,6 @@
+{
+  "name": "SAMPLE WEBSITE",
+  "description": "SAMPLE WEBSITE is a digital creative agency specializing in luxury website design, web development, UI/UX systems, brand identity, and e-commerce flagships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
